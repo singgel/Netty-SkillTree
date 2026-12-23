@@ -8,7 +8,7 @@ import io.netty.handler.codec.http.*;
 import io.netty.util.CharsetUtil;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/8
  *
  * 自定义处理器

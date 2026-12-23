@@ -4,7 +4,7 @@ package com.hks.client;
 * @Title: NettyClientApp
 * @Description: Netty 客户端主程序
 * @Version:1.0.0  
-* @author hekuangsheng
+* @author singgel
 * @date 2018年7月11日
 */
 public class NettyClientApp {

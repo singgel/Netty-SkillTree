@@ -10,7 +10,7 @@ import io.netty.handler.timeout.IdleStateEvent;
 * Title: HelloServerHandler
 * Description:  服务端业务逻辑
 * Version:1.0.0  
-* @author hekuangsheng
+* @author singgel
 * @date 2017年10月8日
  */
 public class NettyServerHandler extends ChannelInboundHandlerAdapter {

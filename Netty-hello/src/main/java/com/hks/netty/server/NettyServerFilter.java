@@ -14,7 +14,7 @@ import io.netty.handler.codec.string.StringEncoder;
  * Description: 
  * Netty 服务端过滤器
  * Version:1.0.0  
- * @author hekuangsheng
+ * @author singgel
  * @date 2017-8-31
   */
 public class NettyServerFilter extends ChannelInitializer<SocketChannel> {

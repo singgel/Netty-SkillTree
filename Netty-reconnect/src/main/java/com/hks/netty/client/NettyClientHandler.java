@@ -17,7 +17,7 @@ import java.util.Date;
 * Title: NettyClientHandler
 * Description: 客户端业务逻辑实现
 * Version:1.0.0  
-* @author hekuangsheng
+* @author singgel
 * @date 2017年10月8日
  */
 public class NettyClientHandler extends  ChannelInboundHandlerAdapter {

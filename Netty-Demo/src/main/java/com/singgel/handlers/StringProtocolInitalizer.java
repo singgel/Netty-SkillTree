@@ -13,7 +13,7 @@ import org.springframework.stereotype.Component;
 /**
  * Just a dummy protocol mainly to show the ServerBootstrap being initialized.
  *
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2017/11/8
  * 
  */

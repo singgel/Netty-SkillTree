@@ -10,7 +10,7 @@ import io.netty.handler.codec.string.StringEncoder;
 import io.netty.util.CharsetUtil;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/8
  */
 public class ChartServerInitializer extends ChannelInitializer<SocketChannel> {

@@ -7,7 +7,7 @@ import io.netty.channel.SimpleChannelInboundHandler;
 import java.util.List;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/9
  */
 public class ServerHandler extends SimpleChannelInboundHandler<AddressBookProtos.AddressBook> {

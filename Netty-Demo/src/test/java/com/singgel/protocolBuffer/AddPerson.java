@@ -18,7 +18,7 @@ import com.singgel.protocolBuffer.protobuf.AddressBookProtos.Person.PhoneType;
  * 使用protobuf类示例:
  * 从控制台输入相关信息，然后将数据序列化到文件。
  *
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/9
  */
 public class AddPerson {

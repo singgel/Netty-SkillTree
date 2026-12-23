@@ -12,7 +12,7 @@ import com.singgel.protocolBuffer.protobuf.AddressBookProtos.Person.PhoneNumber;
  * 从protobuf序列化文件读取数据。
  * @desc com.singgel.protocolBuffer.protobuf.ListPeople
  *
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/11/9
  */
 public class ListPeople {

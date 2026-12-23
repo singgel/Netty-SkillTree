@@ -4,7 +4,7 @@ import java.net.*;
 import java.io.*;
 
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/15
  *
  * 如下的GreetingServer 程序是一个服务器端应用程序，使用 Socket 来监听一个指定的端口。

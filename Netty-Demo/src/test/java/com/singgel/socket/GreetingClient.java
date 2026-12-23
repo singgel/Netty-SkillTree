@@ -3,7 +3,7 @@ package com.singgel.socket;
 import java.net.*;
 import java.io.*;
 /**
- * @Author: hekuangsheng
+ * @Author: singgel
  * @Date: 2018/10/15
  *
  * 如下的 GreetingClient 是一个客户端程序，该程序通过 socket 连接到服务器并发送一个请求，然后等待一个响应。

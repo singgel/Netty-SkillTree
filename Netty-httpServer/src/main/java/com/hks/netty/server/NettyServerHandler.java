@@ -20,7 +20,7 @@ import java.net.InetAddress;
 * Title: NettyServerHandler
 * Description: 服务端业务逻辑
 * Version:1.0.0  
-* @author hekuangsheng
+* @author singgel
 * @date 2017年10月26日
  */
 public class NettyServerHandler extends ChannelInboundHandlerAdapter {

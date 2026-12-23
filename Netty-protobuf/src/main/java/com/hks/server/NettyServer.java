@@ -11,7 +11,7 @@ import io.netty.channel.socket.nio.NioServerSocketChannel;
  * @Title: NettyServer
  * @Description: Netty服务端
  * @Version:1.0.0
- * @author hekuangsheng
+ * @author singgel
  * @date 2017年10月8日
  */
 public class NettyServer {
